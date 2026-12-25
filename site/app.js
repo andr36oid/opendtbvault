@@ -57,13 +57,14 @@
   }
 
   // ---------------------------------------------------------------- browse
+  // the same file from another board revision stays visible, else that board could not be found
+  function hiddenCopy(f) { return !$('f-dups').checked && f.duplicate_of && f.duplicate_of.split('/')[0] === f.console; }
   function filtered() {
     var q = $('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     var fc = $('f-console').value, fs = $('f-soc').value, fo = $('f-os').value, ft = $('f-type').value,
-      fg = $('f-group').value, dups = $('f-dups').checked;
+      fg = $('f-group').value;
     var r = F.filter(function (f) {
-      // the same file from another board revision stays visible, else that board could not be found
-      if (!dups && f.duplicate_of && f.duplicate_of.split('/')[0] === f.console) return false;
+      if (hiddenCopy(f)) return false;
       if (fc && f.console !== fc) return false;
       if (fs && (f.soc || '(unknown)') !== fs) return false;
       if (fo && f.os !== fo) return false;
@@ -102,8 +103,47 @@
     return a;
   }
 
+  // the filters that are on, as [id, what the user sees]; sorting only changes the order and does not count
+  var FILTERS = [['q', 'Search'], ['f-console', 'Console'], ['f-soc', 'SoC'], ['f-os', 'System'], ['f-type', 'Type'], ['f-group', 'Source']];
+  function activeFilters() {
+    return FILTERS.filter(function (x) { return $(x[0]).value.trim() !== ''; });
+  }
+  function clearFilters(ids) {
+    ids.forEach(function (id) { $(id).value = ''; });
+    state.page = 1;
+    // a link such as #/browse?console=X would switch the filter on again after a reload
+    if (location.hash !== '#/browse') history.replaceState(null, '', '#/browse');
+    renderBrowse();
+  }
+  function renderFilterBar(n) {
+    var on = activeFilters(), b = $('active');
+    FILTERS.forEach(function (x) { $(x[0]).classList.toggle('active', $(x[0]).value.trim() !== ''); });
+    b.innerHTML = '';
+    b.hidden = !on.length;
+    if (!on.length) return;
+    var t = document.createElement('b');
+    t.textContent = (on.length === 1 ? 'Filter on: ' : on.length + ' filters on: ') + 'showing ' + n + ' of ' + F.filter(function (f) { return !hiddenCopy(f); }).length + ' files';
+    b.appendChild(t);
+    on.forEach(function (x) {
+      var el = $(x[0]), c = document.createElement('button');
+      c.type = 'button';
+      c.className = 'fchip';
+      c.textContent = x[1] + ': ' + (el.options ? el.options[el.selectedIndex].text : el.value.trim()) + '  \u00d7';
+      c.setAttribute('aria-label', 'Remove filter ' + x[1]);
+      c.onclick = function () { clearFilters([x[0]]); };
+      b.appendChild(c);
+    });
+    var a = document.createElement('button');
+    a.type = 'button';
+    a.className = 'btn primary';
+    a.textContent = 'Clear all filters';
+    a.onclick = function () { clearFilters(FILTERS.map(function (x) { return x[0]; })); };
+    b.appendChild(a);
+  }
+
   function renderBrowse() {
     var r = filtered();
+    renderFilterBar(r.length);
     var pages = Math.max(1, Math.ceil(r.length / PAGE));
     if (state.page > pages) state.page = pages;
     $('count').textContent = r.length + (r.length === 1 ? ' file' : ' files') + (pages > 1 ? ', page ' + state.page + ' of ' + pages : '');

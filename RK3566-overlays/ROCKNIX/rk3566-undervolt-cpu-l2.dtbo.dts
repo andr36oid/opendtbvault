@@ -1,0 +1,43 @@
+/dts-v1/;
+
+/ {
+
+	fragment@0 {
+		target-path = "/opp-table-0";
+
+		__overlay__ {
+
+			opp-408000000 {
+				opp-microvolt = <0xbd358 0xbd358 0x118c30>;
+			};
+
+			opp-600000000 {
+				opp-microvolt = <0xc3500 0xc3500 0x118c30>;
+			};
+
+			opp-816000000 {
+				opp-microvolt = <0xc3500 0xc3500 0x118c30>;
+			};
+
+			opp-1104000000 {
+				opp-microvolt = <0xc3500 0xc3500 0x118c30>;
+			};
+
+			opp-1416000000 {
+				opp-microvolt = <0xcf850 0xcf850 0x118c30>;
+			};
+
+			opp-1608000000 {
+				opp-microvolt = <0xdbba0 0xdbba0 0x118c30>;
+			};
+
+			opp-1800000000 {
+				opp-microvolt = <0xe1d48 0xe1d48 0x118c30>;
+			};
+
+			opp-1992000000 {
+				opp-microvolt = <0xe7ef0 0xe7ef0 0x118c30>;
+			};
+		};
+	};
+};

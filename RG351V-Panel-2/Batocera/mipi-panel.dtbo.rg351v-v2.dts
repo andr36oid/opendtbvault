@@ -1,0 +1,13 @@
+/dts-v1/;
+
+/ {
+
+	fragment@0 {
+		target-path = "/dsi@ff450000/panel@0";
+
+		__overlay__ {
+			compatible = "rocknix,generic-dsi";
+			panel_description = "G size=52,70 delays=20,150,20,120,20 format=rgb888 lanes=4 flags=0xe03\0M clock=50000 horizontal=640,450,70,450 vertical=480,17,5,13 default=1 # max stock fps=60.302720\0M clock=50000 horizontal=640,450,85,450 vertical=480,17,106,13 # fps=49.950050 (target=49.950050)\0M clock=50010 horizontal=640,450,127,450 vertical=480,17,90,13 # fps=50.000000 (target=50.000000)\0M clock=50010 horizontal=640,450,73,450 vertical=480,17,110,13 # fps=50.007000 (target=50.007000)\0M clock=50830 horizontal=640,450,85,450 vertical=480,17,34,13 # fps=57.500000 (target=57.500000)\0M clock=53200 horizontal=640,450,128,450 vertical=480,17,24,13 # fps=59.727499 (target=59.727500)\0M clock=50400 horizontal=640,450,77,450 vertical=480,17,10,13 # fps=59.940060 (target=59.940060)\0M clock=50310 horizontal=640,450,85,450 vertical=480,17,6,13 # fps=60.000000 (target=60.000000)\0M clock=54600 horizontal=640,450,94,450 vertical=480,17,46,13 # fps=60.098800 (target=60.098800)\0M clock=65370 horizontal=640,450,113,450 vertical=480,17,14,13 # (CAN FAIL) fps=75.469999 (target=75.470000)\0M clock=76050 horizontal=640,450,85,450 vertical=480,17,10,13 # (CAN FAIL) fps=90.000000 (target=90.000000)\0M clock=100620 horizontal=640,450,85,450 vertical=480,17,6,13 # (CAN FAIL) fps=120.000000 (target=120.000000)\0I seq=b9f11283 # orig_cmd=0x39\0I seq=b1000000da80 # orig_cmd=0x39\0I seq=b2001370 # orig_cmd=0x39\0I seq=b31010282803ff00000000 # orig_cmd=0x39\0I seq=b480 # orig_cmd=0x15\0I seq=b50a0a # orig_cmd=0x15\0I seq=b67f7f # orig_cmd=0x15\0I seq=b82662f063 # orig_cmd=0x39\0I seq=ba338105f90e0e2000000000000000442500900a0000014f01000037 # orig_cmd=0x39\0I seq=bc47 # orig_cmd=0x15\0I seq=bf021100 # orig_cmd=0x39\0I seq=c0737350500000125000 # orig_cmd=0x39\0I seq=c153c0323277e1dddd77773333 # orig_cmd=0x39\0I seq=c68200bfff00ff # orig_cmd=0x39\0I seq=c7b8000a000000 # orig_cmd=0x39\0I seq=c810401e02 # orig_cmd=0x39\0I seq=cc0b # orig_cmd=0x15\0I seq=e000070d37353f4144060c0d0f111012141a00070d37353f4144060c0d0f111012141a # orig_cmd=0x39\0I seq=e307070b0b0b0b00000000ff00c010 # orig_cmd=0x39\0I seq=e9c810020000b0b11131232880b0b127080004020000000004020000008888ba60240888888888888888ba713518888888888800000001000000000000000000 # orig_cmd=0x39\0I seq=ea970a820203070000000000008188ba17538888888888888088ba0642888888888888230000028000000000000000000000000000000000000000000000 # orig_cmd=0x39\0I seq=efffff01 # orig_cmd=0x39\0I seq=11 wait=200 # orig_cmd=0x5\0I seq=29 wait=50 # orig_cmd=0x5";
+		};
+	};
+};

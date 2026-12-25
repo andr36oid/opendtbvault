@@ -1,0 +1,29 @@
+/dts-v1/;
+
+/ {
+
+	fragment@0 {
+		target-path = "/";
+
+		__overlay__ {
+
+			dsi@ff450000 {
+
+				panel@0 {
+					compatible = "archr,generic-dsi";
+					panel_description = "G size=71,71 delays=100,50,20,200,20 format=rgb888 lanes=4 flags=0xe03\0M clock=40000 horizontal=640,46,2,44 vertical=480,16,2,14 default=1\0M clock=27650 horizontal=640,188,9,190 vertical=480,13,41,5\0M clock=25500 horizontal=640,188,2,190 vertical=480,13,2,5\0M clock=23930 horizontal=640,87,39,87 vertical=480,13,63,5\0M clock=23460 horizontal=640,87,2,87 vertical=480,13,2,5\0M clock=26600 horizontal=640,87,20,87 vertical=480,13,36,5\0M clock=24840 horizontal=640,87,5,87 vertical=480,13,8,5\0# failed to find mode for fps=60.000000 c=30600 h=816 v=500\0M clock=30620 horizontal=640,87,38,87 vertical=480,13,100,5\0M clock=35310 horizontal=640,46,32,44 vertical=480,16,104,14\0M clock=40230 horizontal=640,46,20,44 vertical=480,16,86,14\0M clock=46080 horizontal=640,46,20,44 vertical=480,16,2,14\0I seq=11 wait=150\0I seq=29 wait=50";
+					reset-gpios = <0xffffffff 0x10 0x01>;
+					enable-gpios = <0xffffffff 0x12 0x01>;
+					led-red-gpios = <0xffffffff 0x05 0x00>;
+					led-blue1-gpios = <0xffffffff 0x00 0x00>;
+				};
+			};
+		};
+	};
+
+	__fixups__ {
+		gpio3 = "/fragment@0/__overlay__/dsi@ff450000/panel@0:reset-gpios:0";
+		gpio1 = "/fragment@0/__overlay__/dsi@ff450000/panel@0:enable-gpios:0";
+		gpio0 = "/fragment@0/__overlay__/dsi@ff450000/panel@0:led-red-gpios:0\0/fragment@0/__overlay__/dsi@ff450000/panel@0:led-blue1-gpios:0";
+	};
+};

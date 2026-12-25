@@ -1,0 +1,13 @@
+/dts-v1/;
+
+/ {
+
+	fragment@0 {
+		target-path = "/dsi@fe060000/panel@0";
+
+		__overlay__ {
+			compatible = "rocknix,generic-dsi";
+			panel_description = "G size=62,110 delays=60,100,50,60,20 format=rgb888 lanes=3 flags=0xe03\0M clock=69740 horizontal=720,140,10,20 vertical=1280,13,1,12 default=1 # fps=59.999656 (target=59.999656)\0M clock=70000 horizontal=720,140,30,20 vertical=1280,13,235,12 # fps=49.950050 (target=49.950050)\0M clock=69750 horizontal=720,140,50,20 vertical=1280,13,195,12 # fps=50.000000 (target=50.000000)\0M clock=70010 horizontal=720,140,14,20 vertical=1280,13,261,12 # fps=50.007000 (target=50.007000)\0M clock=70380 horizontal=720,140,20,20 vertical=1280,13,55,12 # fps=57.500000 (target=57.500000)\0M clock=82470 horizontal=720,140,29,20 vertical=1280,13,214,12 # fps=59.727500 (target=59.727500)\0M clock=74520 horizontal=720,140,17,20 vertical=1280,13,81,12 # fps=59.940060 (target=59.940060)\0M clock=70740 horizontal=720,140,20,20 vertical=1280,13,5,12 # (CAN FAIL) fps=60.000000 (target=60.000000)\0M clock=78080 horizontal=720,140,54,20 vertical=1280,13,86,12 # (CAN FAIL) fps=60.098800 (target=60.098800)\0M clock=97280 horizontal=720,140,17,20 vertical=1280,13,132,12 # (CAN FAIL) fps=75.470000 (target=75.470000)\0M clock=106110 horizontal=720,140,20,20 vertical=1280,13,5,12 # (CAN FAIL) fps=90.000000 (target=90.000000)\0M clock=141480 horizontal=720,140,20,20 vertical=1280,13,5,12 # (CAN FAIL) fps=120.000000 (target=120.000000)\0I seq=29 wait=120 # orig_cmd=0x5\0I seq=11 wait=32 # orig_cmd=0x5";
+		};
+	};
+};

@@ -1,54 +1,74 @@
 panel_init	init_len	resolution	panel_compatible	files	consoles	andr36oid_profile
-len370:abc2538808d7	370	640x480	sitronix,st7703 simple-panel-dsi	129	ANS11,clone-type2-G80CA,DC35V,G80C-MB-V1.1-Panel-8,G80CA-MB-V1.2-20250422-Panel-8,G80CA-MB-V1.2-20250423-Panel-8,+38 more	Devices/EE-G80-Panel8,Devices/OkRoll-Clone,Experimental/EE-K36-Panel1,Experimental/EE-V12-Var1-Panel8,Experimental/EE-V12-Var2,Experimental/Kinhank-K36,Experimental/OkRoll-Mux,Experimental/R36S-Y02-Y07,Experimental/XF35H
-len753:cb15584a55e1	753	640x480	elida,kd35t133 simple-panel-dsi	69	G80C-MB-V1.1-Panel-9,G80CA-MB-V1.2,G80CA-MB-V1.2-20250422-Panel-9,G80CA-MB-V1.2-20250423-Panel-9,K36,K36S,+12 more	Experimental/EE-G80-Panel9,Experimental/EE-K36-Panel4,Experimental/EE-V12-Var1-Panel3,Experimental/EE-V12-Var3-Panel3,Experimental/K36S,Experimental/R36T,Experimental/RX6H,rk3326-r36s-clone-k36-panel5
-len763:8443715c6738	763	640x480	elida,kd35t133 simple-panel-dsi	45	HL-R36H-V21,R36S-Panel-4-Type-2,R36S-Panel-4-V22,R36S-V21-2503,R36S-V21-2529,R36S-V21-2544,+13 more	Experimental/R36S-V21,Experimental/R36S-V21-2551-2552,Experimental/R36S-V22
-len370:9e7bb2a3445b	370	720x720	simple-panel-dsi	44	DC40V,Mini40,R36-Max,R36-Max-Type-1,R36-Max-Type-2,R36-Max-Type-3,+6 more	Experimental/R36-Max,Experimental/R36-Ultra,Experimental/S600,Experimental/XF40H,rk3326-r36s-clone-r36max-type2
-len773:a6cce3ac8d2f	773	640x480	elida,kd35t133 simple-panel-dsi	33	HL-R36H-V20,O30S,R36H,R36S-Panel-4,R36S-Panel-4-Type-1,R36S-V21-2537,+7 more	Experimental/R36S-V30-2603,Panels/Panel4
-len928:f260403c4edc	928	640x480	elida,kd35t133 simple-panel-dsi	32	HL-R46H-V22,R36S-Panel-0,R36S-Panel-1,R36S-Panel-2,R36S-Panel-3,R36S-Panel-4,+7 more	Experimental/R36S-V30,rk3326-r46h-v22-android
+len370:abc2538808d7	370	640x480	sitronix,st7703 simple-panel-dsi	154	ANS11,clone-type2-G80CA,DC35V,G80C-MB-V1.1-Panel-8,G80C-V1.0-20250202,G80CA-MB-V1.2-20250422-Panel-8,+47 more	Devices/EE-G80-Panel8,Devices/OkRoll-Clone,Experimental/EE-K36-Panel1,Experimental/EE-V12-Var1-Panel8,Experimental/EE-V12-Var1-Panel8-B,Experimental/EE-V12-Var2,Experimental/Kinhank-K36,Experimental/OkRoll-Mux,Experimental/R36S-Y02-Y07,Experimental/XF35H
+len753:cb15584a55e1	753	640x480	sitronix,st7703 simple-panel-dsi	88	G80C-MB-V1.1-Panel-9,G80CA-MB-V1.2,G80CA-MB-V1.2-20250422-Panel-9,G80CA-MB-V1.2-20250423-Panel-9,K36,K36S,+18 more	Experimental/EE-G80-Panel9,Experimental/EE-K36-Panel4,Experimental/EE-V12-Var1-Panel3,Experimental/EE-V12-Var3-Panel3,Experimental/K36S,Experimental/R36T,Experimental/RX6H,rk3326-r36s-clone-k36-panel5
+len370:9e7bb2a3445b	370	720x720	simple-panel-dsi	54	DC40V,Mini40,R36-Max,R36-Max-Type-1,R36-Max-Type-2,R36-Max-Type-3,+7 more	Experimental/R36-Max,Experimental/R36-Ultra,Experimental/R36T-Max,Experimental/S600,Experimental/XF40H,rk3326-r36s-clone-r36max-type2
+len763:8443715c6738	763	640x480	elida,kd35t133 simple-panel-dsi	50	HL-R36H-V21,R36S-Panel-4-Type-2,R36S-Panel-4-V22,R36S-V21-2024-12-18,R36S-V21-2503,R36S-V21-2529,+15 more	Experimental/R36S-V21,Experimental/R36S-V21-2551-2552,Experimental/R36S-V22
+len928:f260403c4edc	928	640x480	elida,kd35t133 simple-panel-dsi	48	HL-R45H-V22,HL-R46H-V22,R35S,R36S-Panel-0,R36S-Panel-1,R36S-Panel-2,+9 more	Experimental/R36S-V30,rk3326-r46h-v22-android
+len773:a6cce3ac8d2f	773	640x480	elida,kd35t133 simple-panel-dsi	40	HL-R36H-V20,O30S,R36H,R36S-Panel-4,R36S-Panel-4-Type-1,R36S-V21-2024-12-18,+10 more	Experimental/R36S-V30-2603,Panels/Panel4
+len112:e033dc08540e	112	320x480	elida,kd35t133 simple-panel-dsi	37	ODROID-GO2,ODROID-GO2-V1.1,RG351P,RGB10,RGB10S,RGBV10,+3 more	
 len333:0bf3906a55ad	333	720x1280	sitronix,st7703 simple-panel-dsi	29	px30-evb-ddr3-v10,px30-evb-ddr3-v10-avb,px30-evb-ddr3-v10-linux,px30-evb-ddr4-v10,px30-evb-ext-rk618,px30-evb-ext-rk618-avb,+9 more	
+len798:f31ef4f72905	798	1024x768	simple-panel-dsi	26	DC45V,H7,NGP45HT,ODROID-GO2,Pocket-AIS,R36-Max-2,+7 more	Devices/R36-Ultra-X,Experimental/R36-Max-2
+len370:b1037b8dea1f	370	640x480	elida,kd35t133 simple-panel-dsi	24	HL-R50S-V30,R33S,R35S,R35S-V11,R36S-Panel-0,RG351V,+2 more	Experimental/MagicX-XU10,Panels/Panel0,rk3326-r50s-v30-b-android
+len843:ea90b15c2b44	843	1024x768	simple-panel-dsi	22	HL-R40PRO-MAX-V12,HL-R45H-V11,HL-R45H-V20,HL-R45H-V22,HL-R46H-V20,R36H-Pro-Max,+4 more	Devices/R46H
+len323:eabbd1995483	323	640x480	elida,kd35t133 simple-panel-dsi	21	G350,R36S-Panel-5,Soy-Sauce-Panel-1,Soy-Sauce-Panel-2,Y3506-V03-20241210,Y3506-V03-2509,+2 more	Experimental/Soy-Panel5,Experimental/Soy-Panel5-253x,Panels/Panel5
 len755:d8a52c011334	755	640x480	elida,kd35t133 simple-panel-dsi	20	R36S-Panel-6,Soy-Sauce-Panel-4,Y3506-V03-20250317,Y3506-V04-2537,Y3506-V04-253x-Panel-6,Y3506-V04-2548	Experimental/KirbX-Clone,Experimental/Soy-Panel6,Panels/Panel6,rk3326-r36s-clone-soysauce-panel6-pmicfix,rk3326-r36s-clone-soysauce-v03
-len798:f31ef4f72905	798	1024x768	simple-panel-dsi	20	DC45V,H7,ODROID-GO2,R36-Max-2,R36-Ultra-X,RF45H,+3 more	Experimental/R36-Ultra-X,rk3326-r36s-clone-r36max2
-len843:ea90b15c2b44	843	1024x768	simple-panel-dsi	20	HL-R40PRO-MAX-V12,HL-R45H-V11,HL-R45H-V22,HL-R46H-V20,R36H-Pro-Max,R40XX,+3 more	Devices/R46H
-len370:b1037b8dea1f	370	640x480	elida,kd35t133 simple-panel-dsi	18	HL-R50S-V30,R33S,R35S,R35S-V11,R36S-Panel-0,RG351V,+2 more	Panels/Panel0,rk3326-r50s-v30-b-android
-len375:a13ac55d80e1	375	640x480	elida,kd35t133 simple-panel-dsi	17	R36S-Panel-4-Type-1,RK3326-image-default-files,Soy-Sauce-Panel-5,Y3506-V03-20241104,Y3506-V03-20241210,Y3506-v03-2507,+1 more	Experimental/R36S-Panel4-Type1,Experimental/Soy-Panel7,Experimental/Soy-Panel7-253x
-len323:eabbd1995483	323	640x480	elida,kd35t133 simple-panel-dsi	16	G350,R36S-Panel-5,Soy-Sauce-Panel-1,Y3506-V03-2509,Y3506-v03-2533,Y3506-V05-2551	Devices/G350,Experimental/Soy-Panel5,Experimental/Soy-Panel5-253x,Panels/Panel5
-len112:e033dc08540e	112	320x480	elida,kd35t133 simple-panel-dsi	13	ODROID-GO2,RGB10,RGB10S,RGBV10,rk3326-odroidgo2-linux,rk3326-odroidgo2-linux-v11,+1 more	
-len420:df22e664ca56	420	640x480	elida,kd35t133 simple-panel-dsi	10	Soy-Sauce-Panel-3,Y3506-V05-2551,Y3506-V05-2601	Experimental/Soy-V05-2551,Experimental/Soy-V05-2601
-len322:3e6668dd4b20	322	480x854	simple-panel-dsi	9	ODROID-GO3,R50S,RGB10-Max,RGB10-Max-1,RGB10-Max-2	Devices/R50S
-len928:fbafdb51bcfb	928	640x480	elida,kd35t133 simple-panel-dsi	9	R36S-Panel-0,R36S-Panel-1,R36S-Panel-2,R36S-Panel-3,R36S-Panel-4,R36S-Panel-4-V22,+3 more	
-len326:b8f80ba146c1	326	720x720	elida,kd35t133 simple-panel-dsi	8	R36S-Plus,R36S-Plus-V20,R36S-Plus-V20-2551	Panels/R36S-Plus
+len326:b8f80ba146c1	326	720x720	elida,kd35t133 simple-panel-dsi	18	HL-R45H-V22,R36S-Plus,R36S-Plus-V20,R36S-Plus-V20-2551,R46S,RGB30	Panels/R36S-Plus
+len375:a13ac55d80e1	375	640x480	elida,kd35t133 simple-panel-dsi	18	R36S-Panel-4-Type-1,RK3326-image-default-files,Soy-Sauce-Panel-5,Y3506-V03-20241104,Y3506-V03-20241210,Y3506-v03-2507,+2 more	Experimental/R36S-Panel4-Type1,Experimental/Soy-Panel7,Experimental/Soy-Panel7-253x
+len923:e7f072ac603d	923	640x480	elida,kd35t133 simple-panel-dsi	17	HL-R50S-V30,RG353M,RG353V	rk3326-r50s-v30-android
+len322:3e6668dd4b20	322	480x854	elida,kd50t048a simple-panel-dsi	16	ODROID-GO3,R50S,RGB10-Max,RGB10-Max-1,RGB10-Max-2	Devices/R50S,Experimental/RGB10-Max-2
+len928:fbafdb51bcfb	928	640x480	elida,kd35t133 simple-panel-dsi	16	HL-R45H-V22,R36S-Panel-0,R36S-Panel-1,R36S-Panel-2,R36S-Panel-3,R36S-Panel-4,+5 more	
+len420:df22e664ca56	420	640x480	elida,kd35t133 simple-panel-dsi	14	R36S-V20-2552,Soy-Sauce-Panel-3,Y3506-V05-2551,Y3506-V05-2601	Experimental/Soy-V05-2551,Experimental/Soy-V05-2601
+len370:c91bbb1fde17	370	640x480	elida,kd35t133 simple-panel-dsi	12	G350,RG351V	Devices/G350
+len8:8959e0a10c6c	8	640x480	elida,kd35t133 simple-panel-dsi	12	Soy-Sauce-Panel-2,soy-sauce-v04,Y3506-V04-20250529,Y3506-V04-2548,Y3506-V04-2548-Panel-2,Y3506-V05-2551,+2 more	Experimental/Soy-V04-Panel2,Experimental/Soy-V05-Panel2
+len923:91cb8ba31b20	923	640x480	elida,kd35t133 simple-panel-dsi	11	RG353M,RG353P,RG353V,RK2023	
 len768:3e1b8196c1ff	768	720x720	sitronix,st7703 simple-panel-dsi	8	ANS13,R39-Max,T16-Max,T16-Max-S600	Experimental/R39-Max,Experimental/T16-Max
-len8:8959e0a10c6c	8	640x480	elida,kd35t133 simple-panel-dsi	7	Soy-Sauce-Panel-2,soy-sauce-v04,Y3506-V04-2548,Y3506-V04-2548-Panel-2,Y3506-V05-2601	Experimental/Soy-V04-Panel2,Experimental/Soy-V05-Panel2
+len923:225ce2f8eb6a	923	640x480	elida,kd35t133 simple-panel-dsi	7	G350,RG351V,RG353M,RG353P,RG353V	
+len933:0632f23b0065	933	640x480	elida,kd35t133 simple-panel-dsi	7	R36S-Panel-2	Experimental/R36S-Panel2-Repair,Panels/Panel2
+len34:7bcc332251f2	34	640x480	elida,kd35t133 simple-panel-dsi	6	A10-Mini	
+len375:0cb7879a2d81	375	640x480	sitronix,st7703 simple-panel-dsi	6	R36S-clone-type-1-Panel-7,R36S-V12-Variant-3-Panel-A	Experimental/EE-V12-Var3-PanelA
 len614:f7ce1f89e2da	614	480x800	simple-panel-dsi	6	U8,U8-Panel-1	
-len933:0632f23b0065	933	640x480	elida,kd35t133 simple-panel-dsi	6	R36S-Panel-2	Panels/Panel2
 len299:a42642c10bd6	299	640x480	elida,kd35t133 simple-panel-dsi	5	R36S-Panel-1	Panels/Panel1
 len316:a65af1477ed5	316	480x640	sitronix,st7703 simple-panel-dsi	5	D28S,DR28S	Devices/D-28S
+len365:20ca64674836	365	480x640	sitronix,st7703 simple-panel-dsi	5	GKD-Pixel2,GKD-Pixel2S	
+len375:a00bd8c7ed08	375	640x480	simple-panel-dsi	5	R36S-clone-type-1-Panel-4,R36S-V12-2023-08-18	rk3326-r36s-clone-k36-panel4-alt
 len816:ce000ad21b3f	816	720x1280	simple-panel-dsi	5	HL-R50H-V11-2617,R50H	rk3326-r50h-android
 len843:e71b8ef9dcc5	843	1024x768	elida,kd35t133 simple-panel-dsi	5	HL-R36H-ProMax-V20,HL-R45H-V20,R45H	Devices/R45H
 len938:da5748ca44e5	938	640x480	elida,kd35t133 simple-panel-dsi	5	R36S-Panel-3	Experimental/R36S-Panel3-Alt
-len34:7bcc332251f2	34	640x480	simple-panel-dsi	4	A10-Mini	
-len375:0cb7879a2d81	375	640x480	sitronix,st7703 simple-panel-dsi	4	R36S-V12-Variant-3-Panel-A	Experimental/EE-V12-Var3-PanelA
+len130:81c3f7348995	130	720x540	simple-panel-dsi	4	A10-Mini,A10-Mini-V4	
+len202:3635dad7d214	202	960x544	simple-panel-oled-dsi	4	RG503	
+len370:0c7df7fc2e3a	370	640x480	simple-panel-dsi	4	K36,R36S-clone-type-1-Panel-6	rk3326-r36s-clone-k36-panel6
+len375:43076e134b5d	375	640x480	elida,kd35t133 simple-panel-dsi	4	Y3506-V06-20260120,Y3506-V06-2604	Experimental/Soy-V06-2604
+len758:3bf9337f28b7	758	640x480	simple-panel-dsi	4	R36S-clone-type-1-Panel-3,R36S-V20-2534	rk3326-r36s-clone-k36-panel3
 len868:db5c8cd5bb96	868	800x1280	pvo,p101nwwbp-01g simple-panel-dsi	4	px30-ad-r35-mb-rk618-dual-lvds,px30-ad-r35-mb-rk618-hdmi,px30-ad-r35-mb-rk618-hdmi-lvds,px30-ad-r35-mb-rk618-lvds	
+len923:442ee7f95016	923	640x480	elida,kd35t133 simple-panel-dsi	4	RG353M,RG353V	
 len120:37832c1fd4fd	120	320x480	simple-panel-dsi	3	RG351P	
-len130:81c3f7348995	130	720x540	simple-panel-dsi	3	A10-Mini,A10-Mini-V4	
 len164:594f7e3cfba8	164	480x800	simple-panel-dsi	3	R40S	rk3326-r40s-android
-len370:0c7df7fc2e3a	370	640x480	simple-panel-dsi	3	R36S-clone-type-1-Panel-6	rk3326-r36s-clone-k36-panel6
-len370:c91bbb1fde17	370	640x480	simple-panel-dsi	3	G350	
-len375:a00bd8c7ed08	375	640x480	simple-panel-dsi	3	R36S-clone-type-1-Panel-4	rk3326-r36s-clone-k36-panel4-alt
-len758:3bf9337f28b7	758	640x480	simple-panel-dsi	3	R36S-clone-type-1-Panel-3	rk3326-r36s-clone-k36-panel3
-len923:225ce2f8eb6a	923	640x480	elida,kd35t133 simple-panel-dsi	3	RG353M,RG353P,RG353V	
-len923:e7f072ac603d	923	640x480	elida,kd35t133 simple-panel-dsi	3	HL-R50S-V30	rk3326-r50s-v30-android
+len326:ba89f8aa4f34	326	720x720	sitronix,st7703 simple-panel-dsi	3	P50-Pro,R36S-V20-2549	
+len342:30d6950bb3cd	342	480x640	sitronix,st7703 simple-panel-dsi	3	XU-Mini-M	
+len346:f8434f0a5c86	346	480x640	elida,kd35t133 simple-panel-dsi	3	RG-ARC-SD,RG403V	
+len381:6aef5ac9b72f	381	1024x768	simple-panel-dsi	3	RGB20-Pro	
+len753:6bed5ff66013	753	640x480	simple-panel-dsi	3	D007,D007-Plus	
+len196:c56578853ab1	196	480x854	simple-panel-dsi	2	E6	
+len306:4e92aa2a7d98	306	720x1280	simple-panel-dsi	2	RG52-Mini	
 len323:008c76c3fded	323	640x480	simple-panel-dsi	2	RP1	
 len346:4f959c63fdb2	346	480x800	sitronix,st7703 simple-panel-dsi	2	Project-X-Pro	
-len346:f8434f0a5c86	346	480x640	elida,kd35t133 simple-panel-dsi	2	RG-ARC-SD,RG403V	
 len375:3a86f063c495	375	720x1280	simple-panel-dsi	2	RF55H	
 len45:4442c4065852	45	1200x1920	simple-panel-dsi	2	rk3399-tve1030g,rk3399-tve1030g-avb	
 len604:073a925b1eb7	604	480x800	simple-panel-dsi	2	U8-Panel-2	
-len753:6bed5ff66013	753	640x480	simple-panel-dsi	2	D007	
+len67:f8cbee911b75	67	720x720	elida,kd35t133 simple-panel-dsi	2	Retro-Pixel-Pocket	
 len898:bc63104ab4a3	898	480x640	simple-panel-dsi	2	XF28	
 len8:6821e5493c30	8	720x720	simple-panel-dsi	2	T16-Max	
 len8:d0ecb03b9caa	8	800x1280	aoly,sl008pa21y1285-b00 simple-panel-dsi	2	rk3326-863-lp3-v10,rk3326-863-lp3-v10-avb	
+len948:afc0d8d1cce4	948	640x480	elida,kd35t133 simple-panel-dsi	2	R36S-Panel-3,R36S-V12-2023-08-18	Panels/Panel3
+len953:b78ec005df6c	953	640x480	sitronix,st7703 simple-panel-dsi	2	K36	
 len322:b4379a01e298	322	480x854	elida,kd50t048a simple-panel-dsi	1	ODROID-GO3	
-len375:43076e134b5d	375	640x480	elida,kd35t133 simple-panel-dsi	1	Y3506-V06-2604	
+len323:736b84758eda	323	640x480	sitronix,st7703 simple-panel-dsi	1	GameForce-Chi	
+len348:b279eb989511	348	720x1280	simple-panel-dsi	1	X55	
+len369:674f3bb60cb8	369	640x480	simple-panel-dsi	1	Miyoo-Flip	
+len370:49742d9b047a	370	720x1280	elida,kd35t133 simple-panel-dsi	1	RGB10MAX3-Pro	
+len370:f9de099693ce	370	640x480	elida,kd35t133 simple-panel-dsi	1	RG353M	
+len375:84a39a8c5daa	375	720x1280	simple-panel-dsi	1	XF55H	
 len79:48d70bf3c4ae	79	1200x1920	simple-panel-dsi	1	px30-z7-a0-rk618-dsi	
-len948:afc0d8d1cce4	948	640x480	elida,kd35t133 simple-panel-dsi	1	R36S-Panel-3	Panels/Panel3
+len853:cfd5fe17af37	853	640x480	elida,kd35t133 simple-panel-dsi	1	RG353V	
+len8:c83d6038a4cb	8	640x480	sitronix,st7703 simple-panel-dsi	1	R36S-EE-Clone	
+len986:969d88a4ba96	986	720x960	miniloong,pocket1-panel	1	MiniLoong-Pocket-1	

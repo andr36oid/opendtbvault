@@ -103,3 +103,10 @@ tr:hover td { background: color-mix(in srgb, var(--soft) 60%, transparent); }
 .foot .links { display: flex; gap: 1rem; flex-wrap: wrap; align-items: start; }
 .foot .links a { color: var(--muted); }
 pre.dts { max-height: 32rem; overflow: auto; background: var(--soft); border-radius: 10px; padding: 1rem; font: .78rem/1.45 var(--mono); margin: 0; }
+/* filters that are on */
+.active-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: 1rem; padding: .7rem 1rem; border: 1px solid var(--warn);
+  background: var(--warn-bg); border-radius: var(--radius); font-size: .9rem; }
+.active-bar[hidden] { display: none; }
+.fchip { font: inherit; color: var(--fg); background: var(--card); border: 1px solid var(--border); border-radius: 999px; padding: .25rem .8rem; cursor: pointer; }
+.fchip:hover { background: var(--soft); }
+.filters .active { border-color: var(--warn); box-shadow: 0 0 0 1px var(--warn); }

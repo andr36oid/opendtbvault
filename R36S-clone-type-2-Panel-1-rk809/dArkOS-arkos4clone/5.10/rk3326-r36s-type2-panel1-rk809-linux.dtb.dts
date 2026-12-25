@@ -1236,7 +1236,7 @@
 			#power-domain-cells = <0x01>;
 			#address-cells = <0x01>;
 			#size-cells = <0x00>;
-			phandle = <0x86>;
+			phandle = <0x87>;
 
 			power-domain@5 {
 				reg = <0x05>;
@@ -1382,6 +1382,8 @@
 		pinctrl-0 = <0x41 0x42 0x43 0x44>;
 		#sound-dai-cells = <0x00>;
 		status = "okay";
+		assigned-clocks = <0x02 0x14>;
+		assigned-clock-rates = <0xbb8000>;
 		phandle = <0xc6>;
 	};
 
@@ -2328,8 +2330,9 @@
 				#phy-cells = <0x00>;
 				interrupts = <0x00 0x42 0x04 0x00 0x41 0x04 0x00 0x40 0x04>;
 				interrupt-names = "otg-bvalid\0otg-id\0linestate";
-				status = "disabled";
-				phandle = <0x87>;
+				status = "okay";
+				vbus-supply = <0x86>;
+				phandle = <0x88>;
 			};
 		};
 	};
@@ -2343,7 +2346,7 @@
 		resets = <0x02 0x3e>;
 		reset-names = "apb";
 		#phy-cells = <0x00>;
-		power-domains = <0x86 0x0c>;
+		power-domains = <0x87 0x0c>;
 		status = "okay";
 		phandle = <0x53>;
 	};
@@ -2353,7 +2356,7 @@
 		reg = <0x00 0xff2f0000 0x00 0x4000>;
 		clocks = <0x02 0x146>;
 		clock-names = "dphy-ref";
-		power-domains = <0x86 0x0d>;
+		power-domains = <0x87 0x0d>;
 		rockchip,grf = <0x34>;
 		status = "disabled";
 		phandle = <0x111>;
@@ -2369,11 +2372,11 @@
 		g-np-tx-fifo-size = <0x10>;
 		g-rx-fifo-size = <0x118>;
 		g-tx-fifo-size = <0x100 0x80 0x80 0x40 0x20 0x10>;
-		phys = <0x87>;
+		phys = <0x88>;
 		phy-names = "usb2-phy";
-		power-domains = <0x86 0x05>;
+		power-domains = <0x87 0x05>;
 		status = "okay";
-		vbus-supply = <0x88>;
+		vbus-supply = <0x86>;
 		phandle = <0x112>;
 	};
 
@@ -2385,7 +2388,7 @@
 		clock-names = "usbhost\0utmi";
 		phys = <0x89>;
 		phy-names = "usb";
-		power-domains = <0x86 0x05>;
+		power-domains = <0x87 0x05>;
 		status = "disabled";
 		phandle = <0x113>;
 	};
@@ -2398,7 +2401,7 @@
 		clock-names = "usbhost\0utmi";
 		phys = <0x89>;
 		phy-names = "usb";
-		power-domains = <0x86 0x05>;
+		power-domains = <0x87 0x05>;
 		status = "disabled";
 		phandle = <0x114>;
 	};
@@ -2414,7 +2417,7 @@
 		phy-mode = "rmii";
 		pinctrl-names = "default";
 		pinctrl-0 = <0x8a 0x8b>;
-		power-domains = <0x86 0x09>;
+		power-domains = <0x87 0x09>;
 		resets = <0x02 0x5e>;
 		reset-names = "stmmaceth";
 		status = "disabled";
@@ -2432,7 +2435,7 @@
 		max-frequency = <0x8f0d180>;
 		pinctrl-names = "default";
 		pinctrl-0 = <0x8c 0x8d 0x8e 0x8f>;
-		power-domains = <0x86 0x07>;
+		power-domains = <0x87 0x07>;
 		status = "okay";
 		cap-sd-highspeed;
 		supports-sd;
@@ -2459,7 +2462,7 @@
 		max-frequency = <0x8f0d180>;
 		pinctrl-names = "default";
 		pinctrl-0 = <0x91 0x92 0x93 0x94>;
-		power-domains = <0x86 0x0a>;
+		power-domains = <0x87 0x0a>;
 		status = "okay";
 		cap-sd-highspeed;
 		supports-sd;
@@ -2486,7 +2489,7 @@
 		max-frequency = <0x8f0d180>;
 		pinctrl-names = "default";
 		pinctrl-0 = <0x96 0x97 0x98>;
-		power-domains = <0x86 0x0a>;
+		power-domains = <0x87 0x0a>;
 		status = "disabled";
 		phandle = <0x118>;
 	};
@@ -2512,7 +2515,7 @@
 		clock-names = "clk_nandc\0hclk_nandc";
 		assigned-clocks = <0x02 0x37>;
 		assigned-clock-parents = <0x02 0x4f>;
-		power-domains = <0x86 0x0a>;
+		power-domains = <0x87 0x0a>;
 		status = "disabled";
 		phandle = <0x11a>;
 	};
@@ -2524,7 +2527,7 @@
 		interrupt-names = "GPU\0MMU\0JOB";
 		clocks = <0x02 0x49>;
 		#cooling-cells = <0x02>;
-		power-domains = <0x86 0x0e>;
+		power-domains = <0x87 0x0e>;
 		operating-points-v2 = <0x99>;
 		upthreshold = <0x28>;
 		downdifferential = <0x0a>;
@@ -2663,7 +2666,7 @@
 		resets = <0x02 0x24 0x02 0x26>;
 		reset-names = "shared_video_a\0shared_video_h";
 		iommus = <0x9a>;
-		power-domains = <0x86 0x0b>;
+		power-domains = <0x87 0x0b>;
 		rockchip,srv = <0x9b>;
 		rockchip,taskqueue-node = <0x00>;
 		rockchip,resetgroup-node = <0x00>;
@@ -2678,7 +2681,7 @@
 		interrupt-names = "vpu_mmu";
 		clocks = <0x02 0xaf 0x02 0xf4>;
 		clock-names = "aclk\0iface";
-		power-domains = <0x86 0x0b>;
+		power-domains = <0x87 0x0b>;
 		rockchip,shootdown-entire;
 		#iommu-cells = <0x00>;
 		status = "okay";
@@ -2695,7 +2698,7 @@
 		resets = <0x02 0x24 0x02 0x26>;
 		reset-names = "shared_video_a\0shared_video_h";
 		iommus = <0x9a>;
-		power-domains = <0x86 0x0b>;
+		power-domains = <0x87 0x0b>;
 		rockchip,srv = <0x9b>;
 		rockchip,taskqueue-node = <0x00>;
 		rockchip,resetgroup-node = <0x00>;
@@ -2716,7 +2719,7 @@
 		rockchip,srv = <0x9b>;
 		rockchip,taskqueue-node = <0x00>;
 		rockchip,resetgroup-node = <0x00>;
-		power-domains = <0x86 0x0b>;
+		power-domains = <0x87 0x0b>;
 		status = "okay";
 		phandle = <0x11e>;
 	};
@@ -2728,7 +2731,7 @@
 		interrupt-names = "hevc_mmu";
 		clocks = <0x02 0xaf 0x02 0xf4>;
 		clock-names = "aclk\0iface";
-		power-domains = <0x86 0x0b>;
+		power-domains = <0x87 0x0b>;
 		rockchip,shootdown-entire;
 		#iommu-cells = <0x00>;
 		status = "okay";
@@ -2743,7 +2746,7 @@
 		clock-names = "pclk";
 		phys = <0x53>;
 		phy-names = "dphy";
-		power-domains = <0x86 0x0c>;
+		power-domains = <0x87 0x0c>;
 		resets = <0x02 0x3d>;
 		reset-names = "apb";
 		rockchip,grf = <0x34>;
@@ -3041,7 +3044,7 @@
 		resets = <0x02 0x33 0x02 0x34 0x02 0x35>;
 		reset-names = "axi\0ahb\0dclk";
 		iommus = <0xa1>;
-		power-domains = <0x86 0x0c>;
+		power-domains = <0x87 0x0c>;
 		status = "okay";
 		phandle = <0x122>;
 
@@ -3077,7 +3080,7 @@
 		interrupt-names = "vopb_mmu";
 		clocks = <0x02 0xb5 0x02 0xfb>;
 		clock-names = "aclk\0iface";
-		power-domains = <0x86 0x0c>;
+		power-domains = <0x87 0x0c>;
 		#iommu-cells = <0x00>;
 		rockchip,disable-device-link-resume;
 		status = "okay";
@@ -3090,7 +3093,7 @@
 		interrupts = <0x00 0x4c 0x04>;
 		clocks = <0x02 0xb7 0x02 0xfd 0x02 0x35>;
 		clock-names = "aclk_rga\0hclk_rga\0clk_rga";
-		power-domains = <0x86 0x0c>;
+		power-domains = <0x87 0x0c>;
 		status = "okay";
 		phandle = <0x123>;
 	};
@@ -3103,7 +3106,7 @@
 		clock-names = "aclk_cif0\0hclk_cif0\0pclk_cif\0cif0_out";
 		resets = <0x02 0x2c 0x02 0x2d 0x02 0x2e>;
 		reset-names = "rst_cif_a\0rst_cif_h\0rst_cif_pclkin";
-		power-domains = <0x86 0x0d>;
+		power-domains = <0x87 0x0d>;
 		pinctrl-names = "cif_pin_all";
 		pinctrl-0 = <0xa5>;
 		iommus = <0xa6>;
@@ -3119,7 +3122,7 @@
 		clock-names = "aclk_cif\0hclk_cif\0pclk_cif\0cif_out";
 		resets = <0x02 0x2c 0x02 0x2d 0x02 0x2e>;
 		reset-names = "rst_cif_a\0rst_cif_h\0rst_cif_pclkin";
-		power-domains = <0x86 0x0d>;
+		power-domains = <0x87 0x0d>;
 		iommus = <0xa6>;
 		status = "disabled";
 		phandle = <0x125>;
@@ -3132,7 +3135,7 @@
 		interrupt-names = "vip_mmu";
 		clocks = <0x02 0xb3 0x02 0xf9>;
 		clock-names = "aclk\0iface";
-		power-domains = <0x86 0x0d>;
+		power-domains = <0x87 0x0d>;
 		rk_iommu,disable_reset_quirk;
 		#iommu-cells = <0x00>;
 		status = "disabled";
@@ -3147,7 +3150,7 @@
 		clock-names = "aclk_isp\0hclk_isp\0clk_isp\0clk_isp_jpe\0pclkin_isp\0clk_cif_pll\0clk_cif_out\0pclk_dphyrx";
 		resets = <0x02 0x2b 0x02 0x2f>;
 		reset-names = "rst_isp\0rst_mipicsiphy";
-		power-domains = <0x86 0x0d>;
+		power-domains = <0x87 0x0d>;
 		pinctrl-names = "default\0isp_dvp8bit2\0isp_dvp10bit\0isp_dvp12bit";
 		pinctrl-0 = <0xa7>;
 		pinctrl-1 = <0xa5>;
@@ -3171,7 +3174,7 @@
 		clocks = <0x02 0xb4 0x02 0xfa 0x02 0x33 0x02 0x15f>;
 		clock-names = "aclk_isp\0hclk_isp\0clk_isp\0pclk_isp";
 		devfreq = <0xab>;
-		power-domains = <0x86 0x0d>;
+		power-domains = <0x87 0x0d>;
 		iommus = <0xaa>;
 		rockchip,grf = <0x34>;
 		status = "disabled";
@@ -3185,7 +3188,7 @@
 		interrupt-names = "isp_mmu";
 		clocks = <0x02 0xb4 0x02 0xfa>;
 		clock-names = "aclk\0iface";
-		power-domains = <0x86 0x0d>;
+		power-domains = <0x87 0x0d>;
 		rk_iommu,disable_reset_quirk;
 		#iommu-cells = <0x00>;
 		status = "okay";
@@ -4628,24 +4631,21 @@
 	};
 
 	rg351-keys {
-		compatible = "adc-keys";
-		keyup-threshold-microvolt = <0x1b7740>;
+		compatible = "rockchip,key";
 		io-channels = <0xc1 0x02>;
-		io-channel-names = "buttons";
-		poll-interval = <0x32>;
 		autorepeat;
 		phandle = <0x17a>;
 
 		vol-down-key {
 			linux,code = <0x72>;
 			label = "volume down";
-			press-threshold-microvolt = <0x473d5>;
+			rockchip,adc_value = <0xa6>;
 		};
 
 		vol-up-key {
 			linux,code = <0x73>;
 			label = "volume up";
-			press-threshold-microvolt = <0x3dcc>;
+			rockchip,adc_value = <0x09>;
 		};
 	};
 
@@ -4834,9 +4834,8 @@
 		regulator-name = "vbus_host";
 		gpio = <0x6d 0x04 0x00>;
 		enable-active-high;
-		regulator-always-on;
 		vin-supply = <0x6b>;
-		phandle = <0x88>;
+		phandle = <0x86>;
 	};
 
 	charge-animation {
