@@ -62,7 +62,8 @@
     var fc = $('f-console').value, fs = $('f-soc').value, fo = $('f-os').value, ft = $('f-type').value,
       fg = $('f-group').value, dups = $('f-dups').checked;
     var r = F.filter(function (f) {
-      if (!dups && f.duplicate_of) return false;
+      // the same file from another board revision stays visible, else that board could not be found
+      if (!dups && f.duplicate_of && f.duplicate_of.split('/')[0] === f.console) return false;
       if (fc && f.console !== fc) return false;
       if (fs && (f.soc || '(unknown)') !== fs) return false;
       if (fo && f.os !== fo) return false;

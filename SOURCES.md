@@ -147,7 +147,7 @@ the source it was found.
 ## issue reports
 
 - Taken: DTBs attached to issue reports (stock, CFW and fixed versions)
-- Files here: 137, in OS folders `andr36oid-community` (1), `dArkOS-arkos4clone` (1), `stock` (2), `unknown-system` (133)
+- Files here: 139, in OS folders `andr36oid-community` (1), `dArkOS-arkos4clone` (1), `stock` (4), `unknown-system` (133)
 - Licence: vendor or CFW files, shared for reference
 
 ## other files
