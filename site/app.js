@@ -57,14 +57,25 @@
   }
 
   // ---------------------------------------------------------------- browse
-  // the same file from another board revision stays visible, else that board could not be found
-  function hiddenCopy(f) { return !$('f-dups').checked && f.duplicate_of && f.duplicate_of.split('/')[0] === f.console; }
+  // Collapse only matching copies. The first path in the archive can have
+  // a different file name, operating system or even board.
+  function uniquePerConsole(files) {
+    var seen = new Set();
+    return files.filter(function (f) {
+      var key = f.console + '/' + f.sha256;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  }
+  function visibleFiles(files) {
+    return $('f-dups').checked ? files : uniquePerConsole(files);
+  }
   function filtered() {
     var q = $('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     var fc = $('f-console').value, fs = $('f-soc').value, fo = $('f-os').value, ft = $('f-type').value,
       fg = $('f-group').value;
     var r = F.filter(function (f) {
-      if (hiddenCopy(f)) return false;
       if (fc && f.console !== fc) return false;
       if (fs && (f.soc || '(unknown)') !== fs) return false;
       if (fo && f.os !== fo) return false;
@@ -80,7 +91,7 @@
       size: function (a, b) { return b.bytes - a.bytes || (a.path < b.path ? -1 : 1); },
       sizeasc: function (a, b) { return a.bytes - b.bytes || (a.path < b.path ? -1 : 1); }
     }[s];
-    return r.sort(cmp);
+    return visibleFiles(r).sort(cmp);
   }
 
   function card(f) {
@@ -122,7 +133,7 @@
     b.hidden = !on.length;
     if (!on.length) return;
     var t = document.createElement('b');
-    t.textContent = (on.length === 1 ? 'Filter on: ' : on.length + ' filters on: ') + 'showing ' + n + ' of ' + F.filter(function (f) { return !hiddenCopy(f); }).length + ' files';
+    t.textContent = (on.length === 1 ? 'Filter on: ' : on.length + ' filters on: ') + 'showing ' + n + ' of ' + visibleFiles(F).length + ' files';
     b.appendChild(t);
     on.forEach(function (x) {
       var el = $(x[0]), c = document.createElement('button');
@@ -171,12 +182,30 @@
   // ---------------------------------------------------------------- file page
   function row(k, v, mono) { return v ? '<dt>' + esc(k) + '</dt><dd' + (mono ? ' class="mono"' : '') + '>' + esc(v) + '</dd>' : ''; }
 
+  function howTo(f) {
+    if (f.file_type === 'dts') {
+      return '<p>This is source code. Open it in a text editor. For a boot card, look for a compiled .dtb for your board and system. Renaming this file will not compile it.</p>';
+    }
+    if (f.file_type === 'dtbo') {
+      return '<p>This is an overlay. It changes parts of a device tree. Use it only with the matching base DTB and the overlay instructions for your system. Keep your original DTB in place.</p>';
+    }
+    if (f.file_type === 'u-boot-dtb') {
+      return '<p>This file is for U-Boot, the bootloader. Keep the system DTB in place. To change the screen or controls, look for the system DTB for your board and operating system.</p>';
+    }
+    return '<ol>' +
+      '<li>Back up the SD card first, or at least the whole boot partition, so you can undo the change.</li>' +
+      '<li>Put the card in a computer and open the boot partition (the small FAT partition).</li>' +
+      '<li>Find the device tree the system loads. Many systems use one file such as <span class="mono">rk3326-r35s-linux.dtb</span> or <span class="mono">rg351mp-kernel.dtb</span>. Rename the downloaded file to exactly that name and replace the original.</li>' +
+      '<li>Eject the card safely, put it back in the console and turn it on. If it does not boot, restore the original from your backup.</li>' +
+      '</ol><p class="note">A device tree for the wrong board can set a wrong voltage. Check the board marking printed on your mainboard before you use it.</p>';
+  }
+
   function renderFile(path) {
     var f = byPath[path], v = $('v-file');
     if (!f) { v.innerHTML = '<p>File not found. <a href="#/browse">Back to the archive</a></p>'; return; }
     var dts = f.file_type === 'dts' ? null : f.path + '.dts';
-    var rel = F.filter(function (o) { return o.console === f.console && o.path !== f.path && !o.duplicate_of; }).slice(0, 12);
-    var same = f.panel_init ? F.filter(function (o) { return o.panel_init === f.panel_init && o.console !== f.console && !o.duplicate_of; }) : [];
+    var rel = uniquePerConsole(F.filter(function (o) { return o.console === f.console && o.sha256 !== f.sha256; })).slice(0, 12);
+    var same = f.panel_init ? F.filter(function (o) { return o.panel_init === f.panel_init && o.console !== f.console; }) : [];
     var consoles = {};
     same.forEach(function (o) { consoles[o.console] = 1; });
     var sc = Object.keys(consoles).sort();
@@ -211,12 +240,7 @@
       row('andr36oid profile', f.andr36oid_profile) +
       '</dl>' + (f.file_type === 'dts' ? '<p class="muted">DTS source files are read as text. Fields are left empty unless they can be read reliably.</p>' : '') + '</div>' +
       '<div class="card panel"><h2>SHA-256</h2><p class="mono">' + esc(f.sha256) + '</p></div>' +
-      '<div class="card panel"><details class="how"><summary>How to use this file</summary><ol>' +
-      '<li>Back up the SD card first, or at least the whole boot partition, so you can undo the change.</li>' +
-      '<li>Put the card in a computer and open the boot partition (the small FAT partition).</li>' +
-      '<li>Find the device tree the system loads. Many systems use one file such as <span class="mono">rk3326-r35s-linux.dtb</span> or <span class="mono">rg351mp-kernel.dtb</span>. Rename the downloaded file to exactly that name and replace the original.</li>' +
-      '<li>Eject the card safely, put it back in the console and turn it on. If it does not boot, restore the original from your backup.</li>' +
-      '</ol><p class="note">A device tree for the wrong board can set a wrong voltage. Check the board marking printed on your mainboard before you use it.</p></details></div>' +
+      '<div class="card panel"><details class="how"><summary>How to use this file</summary>' + howTo(f) + '</details></div>' +
       '</div><div class="stack">' +
       '<div class="card panel"><h2>More files for ' + esc(f.console) + '</h2><div class="rel">' +
       (rel.length ? rel.map(function (o) {
@@ -271,7 +295,12 @@
     if (h === 'panels') { show('panels'); renderPanels(); return; }
     show('browse');
     var m = /[?&]console=([^&]*)/.exec(h);
-    if (m) { $('f-console').value = decodeURIComponent(m[1]); state.page = 1; }
+    if (m) {
+      // Explicit console links promise all its files, even after a search.
+      FILTERS.forEach(function (x) { $(x[0]).value = ''; });
+      $('f-console').value = decodeURIComponent(m[1]);
+      state.page = 1;
+    }
     renderBrowse();
   }
 
